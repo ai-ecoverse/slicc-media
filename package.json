@@ -59,7 +59,7 @@
     "release": "semantic-release"
   },
   "devDependencies": {
-    "@ai-ecoverse/slicc-cdp": "2.10.1",
+    "@ai-ecoverse/slicc-cdp": "2.11.0",
     "@ai-ecoverse/slicc-kernel": "1.200.8",
     "@ai-ecoverse/slicc-shared-web": "2.20.0",
     "@ai-ecoverse/wasm-bash": "5.3.0-23",
