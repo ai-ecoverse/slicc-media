@@ -81,8 +81,7 @@ export interface MicrophoneHeader {
 export type Header = ScreenHeader | CameraHeader | MicrophoneHeader;
 
 export type Video =
-  | { screen: 'monitor' | 'window' }
-  | { camera: string; shown: string; counted: boolean };
+  { screen: 'monitor' | 'window' } | { camera: string; shown: string; counted: boolean };
 
 export interface Recording {
   list: false;

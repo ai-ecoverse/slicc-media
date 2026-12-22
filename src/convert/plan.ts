@@ -2,16 +2,7 @@ import { UsageError } from '../context.ts';
 import type { Invocation } from './args.ts';
 
 export type Container =
-  | 'mp4'
-  | 'mov'
-  | 'webm'
-  | 'mkv'
-  | 'mp3'
-  | 'wav'
-  | 'ogg'
-  | 'flac'
-  | 'adts'
-  | 'mpegts';
+  'mp4' | 'mov' | 'webm' | 'mkv' | 'mp3' | 'wav' | 'ogg' | 'flac' | 'adts' | 'mpegts';
 
 export type VideoCodecName = 'avc' | 'hevc' | 'vp8' | 'vp9' | 'av1';
 
