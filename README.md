@@ -1,5 +1,7 @@
 # slicc-media
 
+![Sliccy, a felt ice-cream cone, turns the crank of a pasta machine that cuts film into strips](https://raw.githubusercontent.com/ai-ecoverse/slicc-media/main/docs/hero.webp)
+
 Media commands for SLICC: `media` converts and `mediaprobe` inspects audio and video files, with ffmpeg's and ffprobe's command-line syntax. They run as slicc-kernel JS programs (`"abi": "js"`), each in a process worker of its own, where the browser's **WebCodecs** does every decode and encode. The package ships **no codecs**: what can be decoded or encoded is whatever the browser offers. Containers are read and written by [mediabunny](https://github.com/Vanilagy/mediabunny).
 
 **This is not FFmpeg.** It contains no FFmpeg code, and the commands have their own names. They take the ffmpeg options agents already know, refuse by name every option they can't honour, and never quietly produce a different file than the one asked for.
